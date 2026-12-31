@@ -1,0 +1,19 @@
+gpui-ultra
+Copyright 2026 SeraProgrammer-org
+
+This product includes software developed as part of:
+
+* zed-industries/gpui (Apache-2.0), commit
+  17109f07a5a7f75b484de73404341b40497c957a — API references and design
+  analysis only; no GPUI source code is redistributed here.
+* longbridge/nsh (Apache-2.0, Copyright 2026 Longbridge), commit
+  dbc33b50f59d4bad964216b72a26dbc540215f88 — `crates/nsh-core/src/reactive.rs`
+  and `crates/nsh-core/src/reactive/tests.rs` are vendored as
+  `crates/gpui-signal/src/reactive.rs` and
+  `crates/gpui-signal/src/reactive/tests.rs` with only the host type
+  reference in `finishes_runs` and one test-only HashMap import changed.
+  `crates/gpui-signal/src/host.rs` and `crates/gpui-signal/src/signal.rs`
+  are adapted from `crates/nsh-core/src/element/reactive.rs` with NSH-specific
+  runtime, view, API, task and error-boundary code removed.
+
+Licensed under the Apache License, Version 2.0; see LICENSE-APACHE.
