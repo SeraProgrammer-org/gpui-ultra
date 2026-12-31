@@ -1,0 +1,9 @@
+[package]
+name = "gpui-signal"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+description = "Fine-grained Solid-style reactive signals for GPUI forks"
+repository = "https://github.com/SeraProgrammer-org/gpui-ultra"
+
+[dependencies]
